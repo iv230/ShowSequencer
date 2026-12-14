@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ShowSequencer/ShowSequencer.csproj">
+    <Platform Project="x64" />
+  </Project>
+</Solution>
